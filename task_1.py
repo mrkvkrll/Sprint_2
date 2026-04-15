@@ -16,7 +16,7 @@ class ExtendedCase(Case):
     def __init__(self, test_case_id, name, step_description, expected_result, precondition, environment):
         self.precondition = precondition
         self.environment = environment
-        Case.__init__( test_case_id, name, step_description, expected_result)
+        Case.__init__(self, test_case_id, name, step_description, expected_result)
 
 
     def print_test_case_info(self):
